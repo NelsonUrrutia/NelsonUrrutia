@@ -5,13 +5,13 @@ I focus on working closely with fundamentals, understanding how tools work, sett
 
 ## My projects
 
-### [Pistómetro](https://pistometro-production.up.railway.app/)
+### [Pistómetro](https://pistometro.com/)
 **A partir de una foto de tu ticket de compra, Pistómetro organiza los productos por categorías y te muestra cómo se distribuyen tus gastos.**
 > 🌐 EN **_Using a photo of your receipt, Pistómetro organizes the products into categories and shows you how your spending is distributed._**
 
 > 🔗 Link de reposotirio: [Pistómetro en Github](https://github.com/NelsonUrrutia/pistometro-pub)
 
-[<img src="assets/pistometro-banner.png" alt="Conéctame thumbnail" width="900">](https://pistometro-production.up.railway.app/) 
+[<img src="assets/pistometro-banner.png" alt="Pistómetro thumbnail" width="900">](https://pistometro.com/) 
 
 ### [Conéctame](https://github.com/NelsonUrrutia/conectame)
 **Conéctame ayuda a personas mayores a unirse a reuniones de Zoom con un toque.**
